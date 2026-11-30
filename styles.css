@@ -1,4 +1,4 @@
- {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -9,4 +9,19 @@ body {
     background: #f1f5f9;
     color: #1e293b;
     padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin: 20px auto 30px;
+}
+
+.header h1 {
+    color: #2563eb;
+    font-size: 30px;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 8px;
 }
