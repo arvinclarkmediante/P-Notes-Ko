@@ -183,3 +183,37 @@ button:hover {
 .statistics {
     width: 100%;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    #task-form {
+        flex-direction: column;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    #task-list li {
+        flex-wrap: wrap;
+    }
+
+    .statistics {
+        gap: 5px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+}
