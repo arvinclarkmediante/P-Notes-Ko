@@ -25,3 +25,17 @@ body {
     color: #64748b;
     margin-top: 8px;
 }
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.task-section h2 {
+    margin-bottom: 15px;
+}
+
