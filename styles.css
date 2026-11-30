@@ -155,3 +155,11 @@ button:hover {
 #empty-state.hidden {
     display: none;
 }
+
+.delete-button {
+    background: #dc2626;
+}
+
+.delete-button:hover {
+    background: #b91c1c;
+}
