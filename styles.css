@@ -172,3 +172,14 @@ button:hover {
 #clear-completed {
     background: #475569;
 }
+
+.list-section {
+    margin-top: 15px;
+}
+
+.task-section,
+.search-section,
+.filters,
+.statistics {
+    width: 100%;
+}
