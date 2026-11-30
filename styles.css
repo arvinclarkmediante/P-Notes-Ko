@@ -129,3 +129,19 @@ button:hover {
     margin-bottom: 10px;
     border-radius: 8px;
 }
+
+.task-name {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task-name.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.task-checkbox {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
