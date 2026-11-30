@@ -71,3 +71,12 @@ button:hover {
     background: #1d4ed8;
 }
 
+.search-section {
+    margin-top: 20px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
